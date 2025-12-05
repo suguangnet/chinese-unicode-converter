@@ -60,3 +60,18 @@ pip install -r requirements.txt
 - Windows/Linux/macOS 均可运行
 
 ## 软件界面
+![软件界面](软件界面.png)
+
+## 技术支持
+
+- **开发者：速光网络软件开发**
+- 官网：suguang.cc
+- 联系电话/微信：15120086569
+- 抖音号：dubaishun12
+
+## 版权信息
+
+Copyright © 2025 速光网络软件开发. All rights reserved.
+
+---
+*关注我们的抖音账号获取最新更新和技术支持！*
